@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HappyMC – Birthday Hack Quest</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">HappyMC</div>
+      <nav>
+        <a href="solutions.html">Lösungen</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Level für Level · 20 Stufen</p>
+          <h1>HappyMC Hack Quest</h1>
+          <p class="lead">
+            Willkommen zur Geburtstagschallenge! Alles ist fiktiv: kein echtes Hacken, nur Rätsel,
+            Logik und Kreativität. Steigere dich Stufe für Stufe und knacke die 20 Levels.
+          </p>
+          <button id="start-button" class="primary">Challenge starten</button>
+        </div>
+        <div class="hero-card">
+          <h2>Was dich erwartet</h2>
+          <ul>
+            <li>20 Rätsel – immer ein Level härter</li>
+            <li>Jede Lösung ist ein einzelnes Wort oder eine kurze Phrase</li>
+            <li>Am Ende wartet eine Überraschung</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="level-header">
+          <div>
+            <h2 id="level-title">Level 1</h2>
+            <p id="level-subtitle">Bereit?</p>
+          </div>
+          <div class="progress">
+            <span id="progress-text">0 / 20</span>
+            <div class="progress-bar">
+              <div id="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="level-body">
+          <p id="level-prompt" class="prompt">
+            Drücke „Challenge starten“, um loszulegen.
+          </p>
+          <div class="hint" id="level-hint"></div>
+          <div class="answer-row">
+            <input
+              id="answer-input"
+              type="text"
+              placeholder="Antwort eingeben"
+              autocomplete="off"
+            />
+            <button id="submit-button" class="primary">Check</button>
+          </div>
+          <p id="feedback" class="feedback"></p>
+        </div>
+      </section>
+
+      <section class="panel rules">
+        <h2>Spielregeln</h2>
+        <ol>
+          <li>Alles ist ein Spiel – keine echten Systeme oder Daten.</li>
+          <li>Schreibweise ist egal, wir prüfen nicht auf Groß-/Kleinschreibung.</li>
+          <li>Wenn du festhängst, schau auf der Lösungsseite nach.</li>
+        </ol>
+      </section>
+    </main>
+
+    <div id="surprise" class="surprise hidden" role="dialog" aria-modal="true">
+      <div class="surprise-card">
+        <p class="eyebrow">Überraschung</p>
+        <h2>Happy Birthday, Shon! 🎉</h2>
+        <p>
+          Du hast alle Levels geschafft – Respekt! Zeit für die nächste Quest:
+          Heute zählt nur Spaß, Pizza und eine epische Party. 🕹️
+        </p>
+        <button id="close-surprise" class="primary">Danke!</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
